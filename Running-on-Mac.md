@@ -2,7 +2,7 @@
 
 2. Download and unzip https://github.com/Microsoft/malmo/releases/download/0.30.0/Malmo-0.30.0-Mac-64bit_withBoost.zip It will create a folder named `Malmo-0.30.0-Mac-64bit_withBoost`
 
-3. `make setup-mac`
+3. Run `make setup-mac` to setup the link to the native MalmoPython library for macOS
 
 4. Open a terminal and start Malmo
 ```
