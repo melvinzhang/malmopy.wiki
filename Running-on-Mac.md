@@ -8,7 +8,7 @@ cd Malmo-0.30.0-Mac-64bit_withBoost/Minecraft
 ./launchClient.sh
 ```
 
-4. Open a terminal, and start Python example
+4. Open a terminal, setup native lib and start Python example
 ```
 cd ai-python-course-master
 make setup-mac
