@@ -2,13 +2,15 @@
 
 2. Download and unzip https://github.com/Microsoft/malmo/releases/download/0.30.0/Malmo-0.30.0-Mac-64bit_withBoost.zip It will create a folder named `Malmo-0.30.0-Mac-64bit_withBoost`
 
-3. Open a terminal and start Malmo
+3. Copy the precompiled MalmoPython.so file into `ai-python-course-master`
+
+4. Open a terminal and start Malmo
 ```
 cd Malmo-0.30.0-Mac-64bit_withBoost/Minecraft
 ./launchClient.sh
 ```
 
-4. Open a terminal, setup native lib and start Python example
+5. Open a terminal, setup native lib and start Python example
 ```
 cd ai-python-course-master
 make setup-macos
