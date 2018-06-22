@@ -13,7 +13,6 @@ cd Malmo-0.30.0-Mac-64bit_withBoost/Minecraft
 5. Open a terminal, setup native lib and start Python example
 ```
 cd ai-python-course-master
-make setup-macos
 python3 src/cliff_walking.py
 ```
 
