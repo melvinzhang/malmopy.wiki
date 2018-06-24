@@ -13,6 +13,7 @@ cd Malmo-0.30.0-Mac-64bit_withBoost/Minecraft
 5. Install dependencies
 ```
 brew install boost-python3 xerces-c
+pip3 install Pillow
 ```
 
 6. Open a terminal and start Python example
