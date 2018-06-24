@@ -10,7 +10,13 @@ cd Malmo-0.30.0-Mac-64bit_withBoost/Minecraft
 ./launchClient.sh
 ```
 
-5. Open a terminal, setup native lib and start Python example
+5. Install dependencies
+```
+brew install boost-python3
+brew install xerces-c
+```
+
+6. Open a terminal and start Python example
 ```
 cd ai-python-course-master
 python3 src/cliff_walking.py
