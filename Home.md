@@ -1,3 +1,3 @@
-Welcome to the ai-python-course wiki!
+Welcome to the malmopy wiki
 
 ![](http://melvinzh.sdf.org/cliff.gif)
